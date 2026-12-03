@@ -14,7 +14,7 @@ import math
 import statistics
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -35,10 +35,15 @@ UA = "Mozilla/5.0 SilverEquilibriumPrice/3.1"
 
 def chart(symbol: str):
     q = urllib.parse.quote(symbol, safe="")
-    now = int(datetime.now(timezone.utc).timestamp())
+    now = datetime.now(timezone.utc)
+    # Sunday is the earliest possible opening of the coming futures week.
+    week_open = (now - timedelta(days=(now.weekday() + 1) % 7)).replace(
+        hour=0, minute=0, second=0, microsecond=0,
+    )
+    cutoff = int(week_open.timestamp())
     url = (
         f"https://query1.finance.yahoo.com/v8/finance/chart/{q}"
-        f"?period1={START}&period2={now}&interval=1wk&events=history"
+        f"?period1={START}&period2={cutoff}&interval=1wk&events=history"
         "&includeAdjustedClose=true"
     )
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
@@ -51,6 +56,8 @@ def chart(symbol: str):
     closes = (((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or [])
     out = {}
     for t, value in zip(ts, closes):
+        if t >= cutoff:
+            continue
         if value is None:
             continue
         value = float(value)
