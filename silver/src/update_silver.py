@@ -5,7 +5,7 @@ import json
 import math
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, time, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,7 +26,7 @@ def get_json(url):
     return json.loads(get_text(url))
 
 
-def yahoo_quote(symbol):
+def yahoo_quote(symbol, *, latest_session=None):
     q = urllib.parse.quote(symbol, safe="")
     now = int(datetime.now(timezone.utc).timestamp())
     start = now - 21 * 86400
@@ -38,14 +38,28 @@ def yahoo_quote(symbol):
     timestamps = result.get("timestamp") or []
     closes = (((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or [])
     for ts, value in reversed(list(zip(timestamps, closes))):
+        session = datetime.fromtimestamp(ts, tz=timezone.utc).date()
+        if latest_session is not None and session > latest_session:
+            continue
         if value is not None and math.isfinite(float(value)) and float(value) > 0:
-            return {"series": symbol, "date": datetime.fromtimestamp(ts, tz=timezone.utc).date().isoformat(), "value": float(value), "source": url}
+            return {"series": symbol, "date": session.isoformat(), "value": float(value), "source": url}
     raise RuntimeError(f"Yahoo has no valid close for {symbol}")
+
+
+def latest_completed_session(now):
+    utc = now.astimezone(timezone.utc)
+    day = utc.date()
+    # 22:15 UTC is after the 17:00 New York close year-round.
+    if utc.time() < time(22, 15):
+        day -= timedelta(days=1)
+    while day.weekday() >= 5:
+        day -= timedelta(days=1)
+    return day
 
 
 def fetch_market():
     try:
-        quote = yahoo_quote("SI=F")
+        quote = yahoo_quote("SI=F", latest_session=latest_completed_session(datetime.now(timezone.utc)))
         return {"usd_oz": quote["value"], "as_of": quote["date"], "freshness_status": "latest_daily_close", "provider": "Yahoo COMEX Silver Futures SI=F", "benchmark_type": "futures", "source": quote["source"]}
     except Exception as yahoo_error:
         payload = get_json("https://api.gold-api.com/price/XAG")
