@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-28T03:28:52.550202+00:00",
-  "status": "PASS",
+  "generated_at_utc": "2026-12-03T13:09:33.676878+00:00",
+  "status": "PARTIAL",
   "purpose": "institutional research inputs; not authorized to change published equilibrium/reference price",
   "point_in_time_policy": {
     "forecast_use": "only observations available before forecast week may be used",
@@ -8,47 +8,12 @@
     "retroactive_revision_policy": "do not treat later revisions as historically known",
     "archive_policy": "daily committed snapshots establish forward point-in-time evidence from activation date"
   },
-  "observations": {
-    "real_yield_10y": {
-      "id": "DFII10",
-      "source": "Federal Reserve/FRED",
-      "role": "precious-metals real-yield channel",
-      "observation_date": "2026-11-25",
-      "value": 2.73,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10"
-    },
-    "broad_usd": {
-      "id": "DTWEXBGS",
-      "source": "Federal Reserve/FRED",
-      "role": "broad USD valuation channel",
-      "observation_date": "2026-11-20",
-      "value": 123.5978,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
-    },
-    "vix": {
-      "id": "VIXCLS",
-      "source": "CBOE via FRED",
-      "role": "risk regime",
-      "observation_date": "2026-11-26",
-      "value": 26.8,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
-    },
-    "breakeven_10y": {
-      "id": "T10YIE",
-      "source": "FRED",
-      "role": "inflation expectations",
-      "observation_date": "2026-11-27",
-      "value": 2.15,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE"
-    },
-    "industrial_production": {
-      "id": "INDPRO",
-      "source": "Federal Reserve/FRED",
-      "role": "industrial-cycle context; release-lag control required",
-      "observation_date": "2026-10-01",
-      "value": 102.2421,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO"
-    }
-  },
-  "errors": {}
+  "observations": {},
+  "errors": {
+    "real_yield_10y": "The read operation timed out",
+    "broad_usd": "The read operation timed out",
+    "vix": "The read operation timed out",
+    "breakeven_10y": "The read operation timed out",
+    "industrial_production": "The read operation timed out"
+  }
 }
