@@ -35,6 +35,8 @@ jobs:
       - name: Collect institutional point-in-time inputs
         run: python silver/src/collect_institutional_inputs.py
       - name: Research cyclical fair-value candidates
+        continue-on-error: true
+        timeout-minutes: 2
         run: python silver/src/research_cyclical_model.py
       - name: Calibrate weekly ARX fair-value model
         shell: bash

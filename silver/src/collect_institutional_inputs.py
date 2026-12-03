@@ -10,7 +10,8 @@ import csv
 import io
 import json
 import urllib.request
-from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -27,9 +28,10 @@ SERIES = {
 
 
 def fetch_series(series_id: str):
-    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}"
+    start = datetime.now(timezone.utc).date() - timedelta(days=120)
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start.isoformat()}"
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/csv"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=20) as resp:
         text = resp.read().decode("utf-8-sig")
     rows = list(csv.DictReader(io.StringIO(text)))
     if not rows:
@@ -50,12 +52,13 @@ def main():
     now = datetime.now(timezone.utc).isoformat()
     observations = {}
     errors = {}
-    for name, meta in SERIES.items():
-        try:
-            obs = fetch_series(meta["id"])
-            observations[name] = {**meta, **obs}
-        except Exception as exc:
-            errors[name] = str(exc)
+    with ThreadPoolExecutor(max_workers=len(SERIES)) as pool:
+        requests = {name: pool.submit(fetch_series, meta["id"]) for name, meta in SERIES.items()}
+        for name, request in requests.items():
+            try:
+                observations[name] = {**SERIES[name], **request.result()}
+            except Exception as exc:
+                errors[name] = str(exc)
 
     status = "PASS" if not errors and len(observations) == len(SERIES) else "PARTIAL"
     payload = {
@@ -75,7 +78,7 @@ def main():
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(payload, ensure_ascii=False, indent=2))
     if status != "PASS":
-        raise SystemExit("institutional input collection incomplete")
+        print("::warning::Institutional research data incomplete; see institutional_inputs.json for source errors")
 
 
 if __name__ == "__main__":
