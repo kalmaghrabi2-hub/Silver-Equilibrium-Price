@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T11:05:56.383530+00:00",
+  "generated_at_utc": "2026-12-05T03:41:13.363042+00:00",
   "model": "silver-weekly-benchmark-aware-ridge-v3",
   "frequency": "weekly",
   "forecast_horizon_weeks": 1,
@@ -120,7 +120,7 @@
     "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
   },
   "strict_validation": {
-    "generated_at_utc": "2026-12-04T11:05:59.946999+00:00",
+    "generated_at_utc": "2026-12-05T03:41:16.362702+00:00",
     "checks": {
       "nonzero_model_weight": true,
       "min_mse_skill": false,
