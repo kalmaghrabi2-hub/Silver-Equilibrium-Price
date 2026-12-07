@@ -1,6 +1,6 @@
 {
-  "as_of_date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T03:18:52.188789+00:00",
+  "as_of_date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T03:34:16.028274+00:00",
   "model_version": "silver-benchmark-aware-physical-diagnostic-v1.2-no-clipping",
   "market": {
     "usd_oz": 45.68299865722656,
@@ -8,42 +8,42 @@
     "freshness_status": "latest_daily_close",
     "provider": "Yahoo COMEX Silver Futures SI=F",
     "benchmark_type": "futures",
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1794712732&period2=1796527132&interval=1d&events=history"
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1794800056&period2=1796614456&interval=1d&events=history"
   },
   "macro": {
     "GC=F": {
       "series": "GC=F",
-      "date": "2026-12-04",
-      "value": 3783.300048828125,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1794712732&period2=1796527132&interval=1d&events=history"
+      "date": "2026-12-07",
+      "value": 3800.10009765625,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1794800056&period2=1796614456&interval=1d&events=history"
     },
     "DX-Y.NYB": {
       "series": "DX-Y.NYB",
-      "date": "2026-12-04",
-      "value": 104.9000015258789,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1794712732&period2=1796527132&interval=1d&events=history"
+      "date": "2026-12-07",
+      "value": 105.00499725341797,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1794800056&period2=1796614456&interval=1d&events=history"
     },
     "^TNX": {
       "series": "^TNX",
       "date": "2026-12-04",
       "value": 5.021999835968018,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1794712732&period2=1796527132&interval=1d&events=history"
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1794800056&period2=1796614456&interval=1d&events=history"
     },
     "^VIX": {
       "series": "^VIX",
       "date": "2026-12-04",
       "value": 21.670000076293945,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1794712732&period2=1796527132&interval=1d&events=history"
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1794800056&period2=1796614456&interval=1d&events=history"
     },
     "HG=F": {
       "series": "HG=F",
-      "date": "2026-12-04",
-      "value": 5.578000068664551,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1794712732&period2=1796527132&interval=1d&events=history"
+      "date": "2026-12-07",
+      "value": 5.603000164031982,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1794800056&period2=1796614456&interval=1d&events=history"
     }
   },
   "calibration": {
-    "generated_at_utc": "2026-12-06T03:18:48.610054+00:00",
+    "generated_at_utc": "2026-12-07T03:34:12.395178+00:00",
     "model": "silver-weekly-benchmark-aware-ridge-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -164,7 +164,7 @@
       "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
     },
     "strict_validation": {
-      "generated_at_utc": "2026-12-06T03:18:52.113321+00:00",
+      "generated_at_utc": "2026-12-07T03:34:15.953042+00:00",
       "checks": {
         "nonzero_model_weight": true,
         "min_mse_skill": false,
