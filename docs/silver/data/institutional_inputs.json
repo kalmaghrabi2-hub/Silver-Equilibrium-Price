@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T02:29:38.076737+00:00",
+  "generated_at_utc": "2026-12-18T01:30:14.515822+00:00",
   "status": "PASS",
   "purpose": "institutional research inputs; not authorized to change published equilibrium/reference price",
   "point_in_time_policy": {
@@ -13,9 +13,9 @@
       "id": "DFII10",
       "source": "Federal Reserve/FRED",
       "role": "precious-metals real-yield channel",
-      "observation_date": "2026-12-15",
-      "value": 2.77,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-19"
+      "observation_date": "2026-12-16",
+      "value": 2.81,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-20"
     },
     "broad_usd": {
       "id": "DTWEXBGS",
@@ -23,23 +23,23 @@
       "role": "broad USD valuation channel",
       "observation_date": "2026-12-11",
       "value": 125.1602,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-19"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-20"
     },
     "vix": {
       "id": "VIXCLS",
       "source": "CBOE via FRED",
       "role": "risk regime",
-      "observation_date": "2026-12-15",
-      "value": 25.4,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-19"
+      "observation_date": "2026-12-16",
+      "value": 23.77,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-20"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "source": "FRED",
       "role": "inflation expectations",
-      "observation_date": "2026-12-16",
-      "value": 2.09,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-19"
+      "observation_date": "2026-12-17",
+      "value": 2.13,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-20"
     },
     "industrial_production": {
       "id": "INDPRO",
@@ -47,7 +47,7 @@
       "role": "industrial-cycle context; release-lag control required",
       "observation_date": "2026-11-01",
       "value": 102.2902,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2026-08-19"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2026-08-20"
     }
   },
   "errors": {}
