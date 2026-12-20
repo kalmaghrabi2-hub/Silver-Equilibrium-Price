@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T01:21:07.892261+00:00",
+  "generated_at_utc": "2026-12-20T01:00:25.443007+00:00",
   "status": "PARTIAL",
   "purpose": "institutional research inputs; not authorized to change published equilibrium/reference price",
   "point_in_time_policy": {
@@ -9,33 +9,19 @@
     "archive_policy": "daily committed snapshots establish forward point-in-time evidence from activation date"
   },
   "observations": {
-    "real_yield_10y": {
-      "id": "DFII10",
-      "source": "Federal Reserve/FRED",
-      "role": "precious-metals real-yield channel",
-      "observation_date": "2026-12-17",
-      "value": 2.86,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-21"
-    },
-    "breakeven_10y": {
-      "id": "T10YIE",
-      "source": "FRED",
-      "role": "inflation expectations",
-      "observation_date": "2026-12-18",
-      "value": 2.14,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-21"
-    },
     "industrial_production": {
       "id": "INDPRO",
       "source": "Federal Reserve/FRED",
       "role": "industrial-cycle context; release-lag control required",
       "observation_date": "2026-11-01",
       "value": 102.2902,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2026-08-21"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2026-08-22"
     }
   },
   "errors": {
+    "real_yield_10y": "HTTP Error 403: Forbidden",
     "broad_usd": "HTTP Error 403: Forbidden",
-    "vix": "HTTP Error 403: Forbidden"
+    "vix": "HTTP Error 403: Forbidden",
+    "breakeven_10y": "HTTP Error 403: Forbidden"
   }
 }
