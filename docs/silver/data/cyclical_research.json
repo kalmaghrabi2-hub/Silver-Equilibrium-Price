@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-18T01:30:31.348570+00:00",
+  "generated_at_utc": "2026-12-22T03:21:33.195724+00:00",
   "model": "silver-cyclical-return-ridge-research-v1.1",
   "status": "RESEARCH_ONLY",
   "promotion_eligible": false,
   "promotion_blocker": "Historical FRED CSV is current-vintage. ALFRED point-in-time vintages or a sufficiently long committed forward archive are required before publication promotion.",
   "data_sources": {
-    "target": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1797557415&interval=1wk&events=history&includeAdjustedClose=true",
-    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1797557415&interval=1wk&events=history&includeAdjustedClose=true",
-    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1797557415&interval=1wk&events=history&includeAdjustedClose=true",
+    "target": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1797909669&interval=1wk&events=history&includeAdjustedClose=true",
+    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1797909669&interval=1wk&events=history&includeAdjustedClose=true",
+    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1797909669&interval=1wk&events=history&includeAdjustedClose=true",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
     "DTWEXBGS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
     "VIXCLS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
@@ -27,55 +27,55 @@
     "ridge_lambda": 0.5,
     "model_weight": 0.25,
     "validation_metrics": {
-      "mse": 0.859290415251406,
-      "naive_mse": 0.8607361577772001,
-      "mape_pct": 2.991375916984123,
-      "naive_mape_pct": 3.0056475356337415,
-      "mse_skill_pct": 0.16796581771674202,
-      "relative_mape_improvement_pct": 0.47482675464837537,
-      "direction_accuracy_pct": 53.205128205128204
+      "mse": 0.8650410958395515,
+      "naive_mse": 0.8662389271445159,
+      "mape_pct": 3.015727864783927,
+      "naive_mape_pct": 3.0275272338725383,
+      "mse_skill_pct": 0.13827955168361772,
+      "relative_mape_improvement_pct": 0.38973618326525966,
+      "direction_accuracy_pct": 52.56410256410256
     }
   },
   "final_oos": {
-    "start": "2022-01-03",
-    "end": "2026-12-18",
+    "start": "2022-01-10",
+    "end": "2026-12-22",
     "n": 260,
-    "mse": 8.333076314890842,
-    "naive_mse": 8.29851420448526,
-    "mape_pct": 3.922291904527422,
-    "naive_mape_pct": 3.9165902205433096,
-    "mse_skill_pct": -0.41648552444366604,
-    "relative_mape_improvement_pct": -0.14557775164237774,
-    "direction_accuracy_pct": 46.92307692307692,
-    "fit_score_100_minus_mape_pct": 96.07770809547257,
-    "naive_fit_score_100_minus_mape_pct": 96.08340977945669,
-    "dm_stat": -1.059020266230964,
-    "dm_one_sided_p_value": 0.8552047249294804,
+    "mse": 8.301523128433685,
+    "naive_mse": 8.267680835128438,
+    "mape_pct": 3.8832114349256415,
+    "naive_mape_pct": 3.8779581905107277,
+    "mse_skill_pct": -0.4093323627280654,
+    "relative_mape_improvement_pct": -0.13546418390400342,
+    "direction_accuracy_pct": 47.69230769230769,
+    "fit_score_100_minus_mape_pct": 96.11678856507436,
+    "naive_fit_score_100_minus_mape_pct": 96.12204180948928,
+    "dm_stat": -1.0367240149964385,
+    "dm_one_sided_p_value": 0.8500677516809124,
     "positive_52w_windows": 1,
     "windows": [
       {
         "window": 1,
-        "mse_skill_pct": -0.11294549544125232,
+        "mse_skill_pct": -0.055588744053514105,
         "positive": false
       },
       {
         "window": 2,
-        "mse_skill_pct": -0.4056358084818079,
+        "mse_skill_pct": -0.44527873730508816,
         "positive": false
       },
       {
         "window": 3,
-        "mse_skill_pct": 0.26420566144756963,
+        "mse_skill_pct": 0.3147916815611107,
         "positive": true
       },
       {
         "window": 4,
-        "mse_skill_pct": -1.319017398971134,
+        "mse_skill_pct": -0.666991406771289,
         "positive": false
       },
       {
         "window": 5,
-        "mse_skill_pct": -0.29517921221968724,
+        "mse_skill_pct": -0.39401408798056536,
         "positive": false
       }
     ],
