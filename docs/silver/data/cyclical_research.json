@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-23T02:26:07.724491+00:00",
+  "generated_at_utc": "2026-12-24T02:41:36.446435+00:00",
   "model": "silver-cyclical-return-ridge-research-v1.1",
   "status": "RESEARCH_ONLY",
   "promotion_eligible": false,
   "promotion_blocker": "Historical FRED CSV is current-vintage. ALFRED point-in-time vintages or a sufficiently long committed forward archive are required before publication promotion.",
   "data_sources": {
-    "target": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1797992754&interval=1wk&events=history&includeAdjustedClose=true",
-    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1797992754&interval=1wk&events=history&includeAdjustedClose=true",
-    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1797992754&interval=1wk&events=history&includeAdjustedClose=true",
+    "target": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1798080082&interval=1wk&events=history&includeAdjustedClose=true",
+    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1798080082&interval=1wk&events=history&includeAdjustedClose=true",
+    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1798080082&interval=1wk&events=history&includeAdjustedClose=true",
     "DFII10": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
     "DTWEXBGS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
     "VIXCLS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
@@ -38,19 +38,19 @@
   },
   "final_oos": {
     "start": "2022-01-10",
-    "end": "2026-12-23",
+    "end": "2026-12-24",
     "n": 260,
-    "mse": 8.313840674946372,
-    "naive_mse": 8.280127425055323,
-    "mape_pct": 3.899031105511048,
-    "naive_mape_pct": 3.893816207050453,
-    "mse_skill_pct": -0.40715858778976877,
-    "relative_mape_improvement_pct": -0.13392769928771558,
+    "mse": 8.307461304323608,
+    "naive_mse": 8.273674800347823,
+    "mape_pct": 3.8932280960532606,
+    "naive_mape_pct": 3.887977764851015,
+    "mse_skill_pct": -0.40836151759753303,
+    "relative_mape_improvement_pct": -0.13504015505722866,
     "direction_accuracy_pct": 47.69230769230769,
-    "fit_score_100_minus_mape_pct": 96.10096889448896,
-    "naive_fit_score_100_minus_mape_pct": 96.10618379294955,
-    "dm_stat": -1.0327023590257647,
-    "dm_one_sided_p_value": 0.8491283953799301,
+    "fit_score_100_minus_mape_pct": 96.10677190394674,
+    "naive_fit_score_100_minus_mape_pct": 96.11202223514898,
+    "dm_stat": -1.0349855060364035,
+    "dm_one_sided_p_value": 0.8496621599605063,
     "positive_52w_windows": 1,
     "windows": [
       {
@@ -75,7 +75,7 @@
       },
       {
         "window": 5,
-        "mse_skill_pct": -0.3912440803766737,
+        "mse_skill_pct": -0.3927777253465603,
         "positive": false
       }
     ],
