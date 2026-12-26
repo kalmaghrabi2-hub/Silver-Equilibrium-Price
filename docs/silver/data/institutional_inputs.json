@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T02:36:41.194219+00:00",
+  "generated_at_utc": "2026-12-26T02:21:58.222268+00:00",
   "status": "PASS",
   "purpose": "institutional research inputs; not authorized to change published equilibrium/reference price",
   "point_in_time_policy": {
@@ -15,7 +15,7 @@
       "role": "precious-metals real-yield channel",
       "observation_date": "2026-12-22",
       "value": 2.86,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-08-28"
     },
     "broad_usd": {
       "id": "DTWEXBGS",
@@ -23,7 +23,7 @@
       "role": "broad USD valuation channel",
       "observation_date": "2026-12-18",
       "value": 125.8799,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-08-28"
     },
     "vix": {
       "id": "VIXCLS",
@@ -31,7 +31,7 @@
       "role": "risk regime",
       "observation_date": "2026-12-23",
       "value": 15.68,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-08-28"
     },
     "breakeven_10y": {
       "id": "T10YIE",
@@ -39,7 +39,7 @@
       "role": "inflation expectations",
       "observation_date": "2026-12-24",
       "value": 2.17,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=2026-08-28"
     },
     "industrial_production": {
       "id": "INDPRO",
@@ -47,7 +47,7 @@
       "role": "industrial-cycle context; release-lag control required",
       "observation_date": "2026-11-01",
       "value": 102.2902,
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2026-08-27"
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2026-08-28"
     }
   },
   "errors": {}
