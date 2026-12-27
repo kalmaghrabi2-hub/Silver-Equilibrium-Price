@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-26T02:22:33.048386+00:00",
+  "generated_at_utc": "2026-12-27T01:34:06.891141+00:00",
   "model": "silver-weekly-benchmark-aware-ridge-v3",
   "frequency": "weekly",
   "forecast_horizon_weeks": 1,
   "target": "SI=F",
-  "target_source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true",
+  "target_source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true",
   "series": [
     "LAG_SILVER_LOG",
     "GC=F",
@@ -14,37 +14,37 @@
     "HG=F"
   ],
   "predictor_sources": {
-    "LAG_SILVER_LOG": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true",
-    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true",
-    "DX-Y.NYB": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true",
-    "^TNX": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true",
-    "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true",
-    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1797724800&interval=1wk&events=history&includeAdjustedClose=true"
+    "LAG_SILVER_LOG": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true",
+    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true",
+    "DX-Y.NYB": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true",
+    "^TNX": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true",
+    "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true",
+    "HG=F": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1798329600&interval=1wk&events=history&includeAdjustedClose=true"
   },
   "beta": [
-    2.7721082260806176,
-    0.6575777958568855,
-    0.009628127506112078,
-    -0.00298018132809266,
-    -0.002825793836555201,
-    -0.0002562563607866439,
-    0.0035371259721052465
+    2.772818791272692,
+    0.6578565361178824,
+    0.0096245755634037,
+    -0.0029826970745306476,
+    -0.002836418728561345,
+    -0.0002555503200079559,
+    0.0035383532404603575
   ],
   "means": [
-    2.7705447873372115,
-    1366.5327252535362,
-    92.77905252306523,
-    3.286296643381911,
-    19.542893575162303,
-    2.9588119523605174
+    2.7712619984068243,
+    1368.2161682084452,
+    92.78889298074365,
+    3.287529493671912,
+    19.541325553177224,
+    2.960577566304176
   ],
   "sds": [
-    0.6730177489147631,
-    935.635015395117,
-    11.065539989385451,
-    1.2246072844863987,
-    8.301965076407688,
-    1.3072819533201523
+    0.6732969149292639,
+    937.3705305395283,
+    11.067513309483287,
+    1.2250126850372383,
+    8.2991444676969,
+    1.3084412324016534
   ],
   "ridge_lambda": 0.5,
   "blend_weight_vs_persistence": 0.25,
@@ -67,41 +67,41 @@
     ],
     "selected_validation_metrics": {
       "n": 156,
-      "r2": 0.9595,
-      "mape_pct": 2.998,
-      "accuracy_pct": 97.002,
+      "r2": 0.9593,
+      "mape_pct": 2.993,
+      "accuracy_pct": 97.007,
       "rmse_usd_oz": 0.927,
-      "naive_mape_pct": 3.01,
-      "naive_accuracy_pct": 96.99,
+      "naive_mape_pct": 3.006,
+      "naive_accuracy_pct": 96.994,
       "naive_rmse_usd_oz": 0.928,
-      "skill_vs_naive_mse_pct": 0.045,
+      "skill_vs_naive_mse_pct": 0.068,
       "direction_accuracy_pct": 55.77
     }
   },
   "metrics": {
     "n": 260,
     "r2": 0.9751,
-    "mape_pct": 3.898,
-    "accuracy_pct": 96.102,
+    "mape_pct": 3.896,
+    "accuracy_pct": 96.104,
     "rmse_usd_oz": 2.889,
-    "naive_mape_pct": 3.892,
-    "naive_accuracy_pct": 96.108,
+    "naive_mape_pct": 3.888,
+    "naive_accuracy_pct": 96.112,
     "naive_rmse_usd_oz": 2.876,
-    "skill_vs_naive_mse_pct": -0.968,
-    "direction_accuracy_pct": 52.69,
-    "n_weeks_total": 1372,
+    "skill_vs_naive_mse_pct": -0.971,
+    "direction_accuracy_pct": 52.31,
+    "n_weeks_total": 1373,
     "walk_forward_n": 260,
-    "walk_forward_start": "2021-12-23",
-    "walk_forward_end": "2026-12-10"
+    "walk_forward_start": "2021-12-30",
+    "walk_forward_end": "2026-12-17"
   },
   "walk_forward_gate": "PASS",
   "benchmark_gate": "FAIL",
   "publication_status": "REFERENCE_ONLY",
   "live": {
-    "as_of_week": "2026-12-10",
-    "anchor_usd_oz": 42.746,
-    "raw_model_fair_value_usd_oz": 42.8247,
-    "fair_value_usd_oz": 42.7657,
+    "as_of_week": "2026-12-17",
+    "anchor_usd_oz": 42.424,
+    "raw_model_fair_value_usd_oz": 42.5023,
+    "fair_value_usd_oz": 42.4436,
     "predicted_return_pct": 0.046
   },
   "rules": {
@@ -120,20 +120,21 @@
     "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
   },
   "strict_validation": {
-    "generated_at_utc": "2026-12-26T02:22:35.926289+00:00",
+    "generated_at_utc": "2026-12-27T01:34:10.551287+00:00",
     "checks": {
       "nonzero_model_weight": true,
       "min_mse_skill": false,
       "min_relative_mape_improvement": false,
       "dm_significance": false,
       "regime_stability": false,
-      "directional_information": true
+      "directional_information": false
     },
     "failed_checks": [
       "min_mse_skill",
       "min_relative_mape_improvement",
       "dm_significance",
-      "regime_stability"
+      "regime_stability",
+      "directional_information"
     ],
     "thresholds": {
       "min_mse_skill_pct": 2.0,
@@ -143,41 +144,41 @@
       "min_direction_accuracy_pct": 52.5
     },
     "diagnostics": {
-      "mse_skill_pct": -0.968,
-      "relative_mape_improvement_pct": -0.17,
-      "direction_accuracy_pct": 52.69,
-      "dm_stat": -0.6766,
-      "dm_one_sided_p_value": 0.750686,
+      "mse_skill_pct": -0.971,
+      "relative_mape_improvement_pct": -0.197,
+      "direction_accuracy_pct": 52.31,
+      "dm_stat": -0.6784,
+      "dm_one_sided_p_value": 0.751226,
       "positive_52w_windows": 1,
       "windows": [
         {
-          "start": "2021-12-23",
-          "end": "2022-12-15",
-          "skill_mse_pct": -0.45,
+          "start": "2021-12-30",
+          "end": "2022-12-22",
+          "skill_mse_pct": -0.551,
           "positive": false
         },
         {
-          "start": "2022-12-22",
-          "end": "2023-12-14",
-          "skill_mse_pct": -0.388,
+          "start": "2022-12-29",
+          "end": "2023-12-21",
+          "skill_mse_pct": -0.381,
           "positive": false
         },
         {
-          "start": "2023-12-21",
-          "end": "2024-12-12",
-          "skill_mse_pct": 0.173,
+          "start": "2023-12-28",
+          "end": "2024-12-19",
+          "skill_mse_pct": 0.182,
           "positive": false
         },
         {
-          "start": "2024-12-19",
-          "end": "2025-12-11",
-          "skill_mse_pct": 5.903,
+          "start": "2024-12-26",
+          "end": "2025-12-18",
+          "skill_mse_pct": 6.334,
           "positive": true
         },
         {
-          "start": "2025-12-18",
-          "end": "2026-12-10",
-          "skill_mse_pct": -1.8,
+          "start": "2025-12-25",
+          "end": "2026-12-17",
+          "skill_mse_pct": -2.296,
           "positive": false
         }
       ]
@@ -187,20 +188,20 @@
   "uncertainty": {
     "method": "empirical final-OOS log errors",
     "candidate_80": [
-      40.3957,
-      45.5634
+      40.0914,
+      45.2203
     ],
     "candidate_95": [
-      38.4433,
-      47.1855
+      38.1538,
+      46.8301
     ],
     "persistence_80": [
-      40.417,
-      45.5331
+      40.1125,
+      45.1901
     ],
     "persistence_95": [
-      38.5787,
-      47.2126
+      38.2881,
+      46.857
     ]
   }
 }
