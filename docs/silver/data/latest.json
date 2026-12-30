@@ -1,49 +1,49 @@
 {
-  "as_of_date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T04:14:48.108845+00:00",
+  "as_of_date": "2026-12-30",
+  "generated_at_utc": "2026-12-30T02:44:17.111932+00:00",
   "model_version": "silver-benchmark-aware-physical-diagnostic-v1.2-no-clipping",
   "market": {
-    "usd_oz": 41.553001403808594,
-    "as_of": "2026-12-28",
+    "usd_oz": 41.132999420166016,
+    "as_of": "2026-12-29",
     "freshness_status": "latest_daily_close",
     "provider": "Yahoo COMEX Silver Futures SI=F",
     "benchmark_type": "futures",
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1796703288&period2=1798517688&interval=1d&events=history"
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1796784257&period2=1798598657&interval=1d&events=history"
   },
   "macro": {
     "GC=F": {
       "series": "GC=F",
-      "date": "2026-12-29",
-      "value": 3624.60009765625,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1796703288&period2=1798517688&interval=1d&events=history"
+      "date": "2026-12-30",
+      "value": 3560.89990234375,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1796784257&period2=1798598657&interval=1d&events=history"
     },
     "DX-Y.NYB": {
       "series": "DX-Y.NYB",
-      "date": "2026-12-29",
-      "value": 106.447998046875,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1796703288&period2=1798517688&interval=1d&events=history"
+      "date": "2026-12-30",
+      "value": 106.76499938964844,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1796784257&period2=1798598657&interval=1d&events=history"
     },
     "^TNX": {
       "series": "^TNX",
-      "date": "2026-12-28",
-      "value": 5.0360002517700195,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796703288&period2=1798517688&interval=1d&events=history"
+      "date": "2026-12-29",
+      "value": 5.064000129699707,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796784257&period2=1798598657&interval=1d&events=history"
     },
     "^VIX": {
       "series": "^VIX",
-      "date": "2026-12-28",
-      "value": 15.430000305175781,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796703288&period2=1798517688&interval=1d&events=history"
+      "date": "2026-12-29",
+      "value": 15.550000190734863,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796784257&period2=1798598657&interval=1d&events=history"
     },
     "HG=F": {
       "series": "HG=F",
-      "date": "2026-12-29",
-      "value": 5.484000205993652,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1796703288&period2=1798517688&interval=1d&events=history"
+      "date": "2026-12-30",
+      "value": 5.456999778747559,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1796784257&period2=1798598657&interval=1d&events=history"
     }
   },
   "calibration": {
-    "generated_at_utc": "2026-12-29T04:14:45.724708+00:00",
+    "generated_at_utc": "2026-12-30T02:44:14.194569+00:00",
     "model": "silver-weekly-benchmark-aware-ridge-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -164,7 +164,7 @@
       "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
     },
     "strict_validation": {
-      "generated_at_utc": "2026-12-29T04:14:48.053128+00:00",
+      "generated_at_utc": "2026-12-30T02:44:17.045310+00:00",
       "checks": {
         "nonzero_model_weight": true,
         "min_mse_skill": false,
@@ -338,7 +338,7 @@
     "raw_combined_p_star_usd_oz": 44.8795,
     "applied_combined_p_star_usd_oz": 42.4436,
     "fundamental_p_star_usd_oz": 42.42,
-    "market_vs_pstar_pct": -2.05,
+    "market_vs_pstar_pct": -3.04,
     "guardrail_active": false,
     "status": "REFERENCE_ONLY",
     "confidence": "LOW",
