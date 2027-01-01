@@ -1,49 +1,49 @@
 {
-  "as_of_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T02:46:41.960675+00:00",
+  "as_of_date": "2027-01-01",
+  "generated_at_utc": "2027-01-01T02:46:02.133826+00:00",
   "model_version": "silver-benchmark-aware-physical-diagnostic-v1.2-no-clipping",
   "market": {
-    "usd_oz": 40.27399826049805,
-    "as_of": "2026-12-30",
+    "usd_oz": 42.540000915527344,
+    "as_of": "2026-12-31",
     "freshness_status": "latest_daily_close",
     "provider": "Yahoo COMEX Silver Futures SI=F",
     "benchmark_type": "futures",
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1796870801&period2=1798685201&interval=1d&events=history"
+    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?period1=1796957162&period2=1798771562&interval=1d&events=history"
   },
   "macro": {
     "GC=F": {
       "series": "GC=F",
       "date": "2026-12-31",
-      "value": 3541.699951171875,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1796870802&period2=1798685202&interval=1d&events=history"
+      "value": 3588.89990234375,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1796957162&period2=1798771562&interval=1d&events=history"
     },
     "DX-Y.NYB": {
       "series": "DX-Y.NYB",
       "date": "2026-12-31",
-      "value": 107.00700378417969,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1796870802&period2=1798685202&interval=1d&events=history"
+      "value": 107.4469985961914,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1796957162&period2=1798771562&interval=1d&events=history"
     },
     "^TNX": {
       "series": "^TNX",
-      "date": "2026-12-30",
-      "value": 5.056000232696533,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796870802&period2=1798685202&interval=1d&events=history"
+      "date": "2026-12-31",
+      "value": 5.199999809265137,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796957162&period2=1798771562&interval=1d&events=history"
     },
     "^VIX": {
       "series": "^VIX",
-      "date": "2026-12-30",
-      "value": 16.81999969482422,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796870802&period2=1798685202&interval=1d&events=history"
+      "date": "2026-12-31",
+      "value": 17.690000534057617,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1796957162&period2=1798771562&interval=1d&events=history"
     },
     "HG=F": {
       "series": "HG=F",
       "date": "2026-12-31",
-      "value": 5.5269999504089355,
-      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1796870802&period2=1798685202&interval=1d&events=history"
+      "value": 6.026000022888184,
+      "source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1796957162&period2=1798771562&interval=1d&events=history"
     }
   },
   "calibration": {
-    "generated_at_utc": "2026-12-31T02:46:39.477170+00:00",
+    "generated_at_utc": "2027-01-01T02:45:58.840513+00:00",
     "model": "silver-weekly-benchmark-aware-ridge-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -164,7 +164,7 @@
       "equilibrium_claim_rule": "Near-term forecast cannot by itself validate structural equilibrium; every structural/physical overlay needs separate OOS validation."
     },
     "strict_validation": {
-      "generated_at_utc": "2026-12-31T02:46:41.899953+00:00",
+      "generated_at_utc": "2027-01-01T02:46:02.071309+00:00",
       "checks": {
         "nonzero_model_weight": true,
         "min_mse_skill": false,
@@ -308,37 +308,37 @@
   "model": {
     "weekly_fair_value_usd_oz": 42.42,
     "physical_overlay": {
-      "vintage_type": "FORECAST",
-      "snapshot_year": 2026,
+      "vintage_type": "ACTUAL_STALE",
+      "snapshot_year": 2025,
       "survey_year": 2026,
-      "total_supply_moz": 1066.4,
-      "total_demand_moz": 1112.6,
-      "market_balance_moz": -46.3,
-      "mine_production_moz": 844.1,
-      "recycling_moz": 211.3,
-      "industrial_demand_moz": 639.6,
-      "coin_net_bar_demand_moz": 257.6,
-      "net_etp_investment_moz": 30.0,
-      "demand_supply_ratio": 1.04332333,
+      "total_supply_moz": 1090.4,
+      "total_demand_moz": 1130.6,
+      "market_balance_moz": -40.3,
+      "mine_production_moz": 846.6,
+      "recycling_moz": 197.6,
+      "industrial_demand_moz": 657.4,
+      "coin_net_bar_demand_moz": 217.7,
+      "net_etp_investment_moz": 278.1,
+      "demand_supply_ratio": 1.0368672,
       "elasticity_supply": 0.36,
       "elasticity_demand": -0.4,
       "equilibrium_exponent": 1.31578947,
-      "raw_multiplier": 1.05739054,
-      "diagnostic_multiplier": 1.05739054,
+      "raw_multiplier": 1.04878952,
+      "diagnostic_multiplier": 1.04878952,
       "effective_multiplier": 1.0,
       "multiplier": 1.0,
       "applied_to_pstar": false,
       "guardrail_active": false,
-      "physical_source_gate": "PASS",
+      "physical_source_gate": "STALE",
       "physical_price_validation_gate": "NOT_AVAILABLE",
       "status": "DIAGNOSTIC_ONLY_UNVALIDATED_PRICE_EFFECT",
       "source": "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf",
       "elasticity_source": "https://pubs.usgs.gov/publication/ofr20251047/full"
     },
-    "raw_combined_p_star_usd_oz": 44.8795,
+    "raw_combined_p_star_usd_oz": 44.5144,
     "applied_combined_p_star_usd_oz": 42.4436,
     "fundamental_p_star_usd_oz": 42.42,
-    "market_vs_pstar_pct": -5.07,
+    "market_vs_pstar_pct": 0.27,
     "guardrail_active": false,
     "status": "REFERENCE_ONLY",
     "confidence": "LOW",
@@ -352,7 +352,7 @@
     "governance": {
       "weekly_walk_forward": "PASS",
       "benchmark_gate": "FAIL",
-      "physical_source_gate": "PASS",
+      "physical_source_gate": "STALE",
       "physical_price_validation_gate": "NOT_AVAILABLE",
       "physical_overlay_applied": false,
       "failed_or_unvalidated_layers_have_zero_price_weight": true,
